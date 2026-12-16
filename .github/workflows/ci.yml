@@ -83,7 +83,7 @@ jobs:
           grep -c '^SF:' coverage/esdk.lcov
       - name: Upload the line coverage report
         if: matrix.version == 17
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: local-coverage-esdk
           path: coverage/*.lcov
