@@ -5,5 +5,6 @@
   "encrypt-rejects-empty-encryption-context-value",
   "encrypt-accepts-reserved-prefix-encryption-context-key",
   "encryption-context-value-length-capped-at-32767",
-  "encrypt-accepts-zero-frame-length"
+  "encrypt-accepts-zero-frame-length",
+  "aws-kms-discovery-keyring-fails-on-other-provider-info"
 ]
